@@ -277,6 +277,42 @@
     form.addEventListener('submit', send);
   }
 
+  function bindFilms(scope) {
+    var btns = [].slice.call((scope || document).querySelectorAll('.cg-film-btn[data-film-src]'));
+    btns.forEach(function (btn) {
+      if (btn.dataset.bound) return;
+      btn.dataset.bound = '1';
+      btn.addEventListener('click', function () {
+        var src = btn.getAttribute('data-film-src');
+        if (!src || !btn.parentNode) return;
+        var img = btn.querySelector('img');
+        var video = document.createElement('video');
+        video.className = 'cg-film-video';
+        video.controls = true;
+        video.playsInline = true;
+        video.setAttribute('playsinline', '');
+        video.setAttribute('preload', 'none');
+        video.preload = 'none';
+        var w = btn.getAttribute('data-film-w');
+        var h = btn.getAttribute('data-film-h');
+        if (w) video.setAttribute('width', w);
+        if (h) video.setAttribute('height', h);
+        var poster = img ? (img.getAttribute('src') || img.getAttribute('data-cg-src')) : '';
+        if (poster) video.poster = poster;
+        var label = btn.getAttribute('aria-label');
+        if (label) video.setAttribute('aria-label', label.replace(/^Play\s+/i, ''));
+        var source = document.createElement('source');
+        source.src = src;
+        source.type = 'video/mp4';
+        video.appendChild(source);
+        btn.parentNode.replaceChild(video, btn);
+        video.focus();
+        var p = video.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      });
+    });
+  }
+
   function init(scope) {
     currentRoot = scope || document;
 
@@ -352,6 +388,7 @@
     bindMenu(currentRoot);
     bindFilters(currentRoot);
     bindForm(currentRoot);
+    bindFilms(currentRoot);
 
     if (!scrollBound) {
       scrollBound = true;
