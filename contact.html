@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a project | CineGlam Media</title>
+<meta name="description" content="Send CineGlam Media a brief: name, company, what you need and the story you want to tell.">
+<meta name="theme-color" content="#151310">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/iserif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-cg-standalone>
+<a class="cg-skip" href="#main">Skip to content</a>
+<div class="cg-progress" aria-hidden="true"><i></i></div>
+<header class="cg-nav" id="top">
+  <a class="cg-brand" href="index.html" aria-label="CineGlam Media, home">
+    <span class="cg-mark" aria-hidden="true"><svg viewBox="0 0 64 64" role="presentation"><rect width="64" height="64" rx="8" fill="#151310"/><path d="M17 14h30v36H17z" fill="none" stroke="#d87939" stroke-width="4"/><path d="M25 14v36M39 14v36" fill="none" stroke="#d87939" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#f2eee7"/></svg></span>
+    <span class="cg-brand-name">CineGlam<span>Media</span></span>
+  </a>
+  <nav class="cg-nav-links" aria-label="Pages"><a href="work.html">Work</a><a href="services.html">Services</a><a href="studio.html">Studio</a><a href="about.html">About</a><a href="process.html">Process</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <a class="cg-nav-cta" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
+  <button class="cg-burger" type="button" aria-expanded="false" aria-controls="cg-menu"><span></span><span></span><em>Menu</em></button>
+</header>
+
+<div class="cg-menu" id="cg-menu" hidden>
+  <nav aria-label="Pages"><a href="work.html"><i>01</i>Work</a><a href="services.html"><i>02</i>Services</a><a href="studio.html"><i>03</i>Studio</a><a href="about.html"><i>04</i>About</a><a href="process.html"><i>05</i>Process</a><a href="contact.html"><i>06</i>Contact</a></nav>
+  <p class="cg-menu-mail"><a href="mailto:ajinkyamoghe2@gmail.com">ajinkyamoghe2@gmail.com</a></p>
+</div>
+<main id="main">
+<section class="cg-page-head">
+  <p class="cg-crumb"><a href="index.html">Home</a> <span>/</span> Start a project</p>
+  <p class="cg-label"><i>06</i>Start a project</p>
+  <h1 class="cg-h1">Have a brand to <em>build</em>?</h1>
+  <p class="cg-lede">Tell us what you are making, where it needs to go and what you want people to feel. Good work starts with a good brief.</p>
+</section>
+<div class="cg-form-wrap">
+  <div>
+    <p class="cg-label"><i>01</i>Send a brief</p>
+    <p class="cg-form-note">Send as much or as little as you have. We read every brief and reply with a human, not a sequence.</p>
+    <p style="margin-top:26px"><a class="cg-mail" href="mailto:ajinkyamoghe2@gmail.com">ajinkyamoghe2@gmail.com</a></p>
+    <div class="cg-slots" style="margin-top:26px">
+      <p class="cg-slot"><span>Phone</span><em>to be added</em></p>
+      <p class="cg-slot"><span>City</span><em>to be added</em></p>
+    </div>
+  </div>
+  <div>
+    <form class="cg-form" name="brief" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="brief">
+      <p hidden><label>Do not fill this in: <input name="bot-field"></label></p>
+      <div class="cg-f2">
+        <div class="cg-field"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="cg-field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+      </div>
+      <div class="cg-f2">
+        <div class="cg-field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="cg-field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="cg-f2">
+        <div class="cg-field"><label for="f-need">What do you need</label>
+          <select id="f-need" name="need">
+            <option value="">Choose one</option>
+            <option>Digital marketing &amp; social</option>
+            <option>Content creation</option>
+            <option>Production / film</option>
+            <option>Studio booking</option>
+            <option>Podcast production</option>
+            <option>Creator content</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="cg-field"><label for="f-when">Timeline</label><input id="f-when" name="timeline" type="text" placeholder="e.g. shoot in March, live by April"></div>
+      </div>
+      <div class="cg-field cg-field--wide"><label for="f-brief">Project brief *</label>
+        <textarea id="f-brief" name="brief" required placeholder="What are you making, who is it for, and what should it feel like?"></textarea>
+      </div>
+      <div class="cg-field cg-field--wide"><label for="f-links">Links (optional)</label><input id="f-links" name="links" type="text" placeholder="Instagram, website, references"></div>
+      <div><button class="cg-btn" type="submit">Send enquiry <span aria-hidden="true">↗</span></button></div>
+      <p class="cg-form-note">This goes to ajinkyamoghe2@gmail.com. Nothing is shared with anyone else.</p>
+      <div class="cg-form-status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+</main>
+<footer class="cg-footer">
+  <div class="cg-footer-mark" aria-hidden="true"><svg viewBox="0 0 64 64" role="presentation"><rect width="64" height="64" rx="8" fill="#151310"/><path d="M17 14h30v36H17z" fill="none" stroke="#d87939" stroke-width="4"/><path d="M25 14v36M39 14v36" fill="none" stroke="#d87939" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="#f2eee7"/></svg></div>
+  <p class="cg-footer-name">CineGlam Media</p>
+  <p class="cg-footer-line">Creative / Content / Production / Growth</p>
+  <p class="cg-footer-meta">© 2026 CineGlam Media · <a href="mailto:ajinkyamoghe2@gmail.com">ajinkyamoghe2@gmail.com</a></p>
+</footer>
+<script src="main.js" defer></script>
+</body>
+</html>
